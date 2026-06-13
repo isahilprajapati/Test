@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoFlixs - Movie & Anime Catalog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="#" class="logo">N<span>eo</span>F<span>lixs</span></a>
+        </div>
+        <div class="search-bar" id="searchBar">
+            <input type="text" id="searchInput" placeholder="Search movies & anime...">
+            <button id="searchCloseBtn">✕</button>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <button id="mobileCloseBtn">✕</button>
+        <nav>
+            <a href="#trending">Trending</a>
+            <a href="#movies">Movies</a>
+            <a href="#anime">Anime</a>
+            <a href="#top-rated">Top Rated</a>
+        </nav>
+    </div>
+
+    <!-- FILTER SECTION -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-search">
+                <input type="text" id="inlineSearch" placeholder="🔍 Search by title, genre, year...">
+            </div>
+            <div class="filter-buttons" id="filterButtons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="movie">🎬 Movies</button>
+                <button class="filter-btn" data-filter="anime">🌸 Anime</button>
+                <button class="filter-btn" data-filter="Action">Action</button>
+                <button class="filter-btn" data-filter="Adventure">Adventure</button>
+                <button class="filter-btn" data-filter="Sci-Fi">Sci-Fi</button>
+                <button class="filter-btn" data-filter="Fantasy">Fantasy</button>
+                <button class="filter-btn" data-filter="Horror">Horror</button>
+                <button class="filter-btn" data-filter="Romance">Romance</button>
+                <button class="filter-btn" data-filter="Comedy">Comedy</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRENDING SLIDER -->
+    <!-- <section class="section" id="trending">
+        <div class="container">
+            <div class="section-header">
+                <h2>🔥 Trending <span>Now</span></h2>
+                <div class="slider-nav">
+                    <button id="trendingPrev">◀</button>
+                    <button id="trendingNext">▶</button>
+                </div>
+            </div>
+            <div class="trending-slider" id="trendingSlider"></div>
+        </div>
+    </section> -->
+
+    <!-- MOVIES GRID -->
+    <section class="section" id="movies">
+        <div class="container">
+            <h2 class="section-title">🎬 Latest <span>Movies</span></h2>
+            <div class="movie-grid" id="moviesGrid"></div>
+        </div>
+    </section>
+
+    <!-- ANIME GRID -->
+    <section class="section" id="anime">
+        <div class="container">
+            <h2 class="section-title">🌸 Latest <span>Anime</span></h2>
+            <div class="movie-grid" id="animeGrid"></div>
+        </div>
+    </section>
+
+    <!-- TOP RATED -->
+    <section class="section" id="top-rated">
+        <div class="container">
+            <h2 class="section-title">⭐ Top <span>Rated</span></h2>
+            <div class="movie-grid" id="topRatedGrid"></div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 NeoFlixs. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- DETAILS MODAL -->
+    <div class="modal-overlay" id="detailsModal">
+        <div class="modal">
+            <button class="modal-close" id="closeDetails">✕</button>
+            <div class="modal-content" id="modalContent"></div>
+        </div>
+    </div>
+
+    <!-- TRAILER MODAL -->
+    <div class="modal-overlay" id="trailerModal">
+        <div class="modal trailer-modal">
+            <button class="modal-close" id="closeTrailer">✕</button>
+            <div class="video-wrapper">
+                <iframe id="trailerFrame" src="" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
